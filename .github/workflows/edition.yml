@@ -17,7 +17,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      EXPECTED: '250c4ae0addd09f28d1d8c230deba6cb09efa6bc1880f3a66bcf48d6fb8aa5e6'
+      EXPECTED: '644b3ed920afe24ac42d66829a081db6b0bb05d9b5aa649c9ec485181a803768'
       EDITION: 'v2026.12.14'
     steps:
       - name: Verify the draft and mirror only a live, matching AINewsIQ release
