@@ -1,0 +1,9 @@
+base,december_first_utc,december_last_utc,listings,accounts
+Qwen/Qwen3-8B,6,8,13,7
+Qwen/Qwen3-8B,9,9,4,4
+Qwen/Qwen3-8B,10,12,10,4
+Qwen/Qwen3-8B,13,13,1,1
+Qwen/Qwen4-35B-A3B,6,8,462,304
+Qwen/Qwen4-35B-A3B,9,9,105,65
+Qwen/Qwen4-35B-A3B,10,12,277,183
+Qwen/Qwen4-35B-A3B,13,13,73,49

@@ -1,0 +1,302 @@
+id,label,category,role,distinct_neighbors
+anthropic,Anthropic PBC,company,Business,27
+openai,OpenAI,company,Business,12
+google,Google / Alphabet / DeepMind,company,Business,18
+microsoft,Microsoft,company,Business,17
+meta,Meta Platforms,company,Business,19
+nvidia,Nvidia,company,Business,16
+amazon,Amazon / AWS,company,Business,14
+xai,xAI,company,Business,1
+spacex,SpaceX,company,Business,3
+hf,Hugging Face,company,Business,10
+github,GitHub,company,Business,2
+a16z,Andreessen Horowitz,investor,Business,5
+sia,Semiconductor Industry Association,trade,Business,5
+netchoice,NetChoice,trade,Business,2
+ari,Americans for Responsible Innovation,ngo,Policy & research groups,20
+ari_pac,ARI PAC (FEC C00893883),pac,Political groups,23
+anthropac,AnthroPAC (FEC C00946111),pac,Political groups,16
+cg,Coefficient Giving (fka Open Philanthropy),philanthropy,Policy & research groups,15
+cgaf,Coefficient Giving Action Fund (fka Open Philanthropy Action Fund),philanthropy,Policy & research groups,5
+goodventures,Good Ventures,philanthropy,Policy & research groups,15
+horizon,Horizon Institute for Public Service,ngo,Policy & research groups,9
+iaps,Institute for AI Policy and Strategy,ngo,Policy & research groups,6
+redwood,Redwood Research,ngo,Policy & research groups,2
+epoch,Epoch AI,ngo,Policy & research groups,4
+cnas,CNAS,ngo,Policy & research groups,2
+cset,CSET (Georgetown),ngo,Policy & research groups,2
+govai,GovAI,ngo,Policy & research groups,2
+metr,METR,ngo,Policy & research groups,2
+ifp,Institute for Progress,ngo,Policy & research groups,2
+seedai,SeedAI,ngo,Policy & research groups,2
+lawai,LawAI,ngo,Policy & research groups,1
+tarbell,Tarbell Center for AI Journalism,ngo,Policy & research groups,9
+cais_af,Center for AI Safety Action Fund,ngo,Policy & research groups,7
+encode,Encode AI,ngo,Policy & research groups,7
+secureai,Secure AI Project,ngo,Policy & research groups,3
+coincenter,Coin Center,ngo,Policy & research groups,0
+midas,The Midas Project,ngo,Policy & research groups,0
+pfa,Public First Action,pac,Political groups,10
+dov,Defending Our Values PAC (C00928390),pac,Political groups,3
+jd,Jobs and Democracy PAC (C00928374),pac,Political groups,1
+pfpac,"Public First (super PAC, C00930503)",pac,Political groups,4
+ltf,Leading the Future (C00916114),pac,Political groups,5
+baai,Build American AI,pac,Political groups,1
+meta_spac,Meta super PACs (American Technology Excellence Project; Mobilizing Economic Transformation Across California; others),pac,Political groups,2
+nvpac,NVPAC (FEC C00960070),pac,Political groups,1
+urbanlegend,Urban Legend,firm,Lobbying & other firms,3
+carson,Brad Carson,person,People & groups,4
+stewart,Chris Stewart,person,People & groups,1
+amodei,Dario Amodei,person,People & groups,4
+lofgren,Peter Lofgren,person,People & groups,2
+clark,Jack Clark,person,People & groups,1
+karnofsky,Holden Karnofsky,person,People & groups,3
+moskovitz,Dustin Moskovitz,person,People & groups,4
+watney,Caleb Watney,person,People & groups,2
+huang,Jensen Huang,person,People & groups,3
+brockman,Greg & Anna Brockman,person,People & groups,2
+ketchel,Micah Ketchel,person,People & groups,1
+foxkennedy,Amaryllis Fox Kennedy,person,People & groups,1
+andrews,Bruce Andrews,person,People & groups,1
+bores,Alex Bores,person,People & groups,2
+kdcr,Kountoupes Denham Carr & Reid,lobby_firm,Lobbying & other firms,3
+navigators,Navigators Global,lobby_firm,Lobbying & other firms,2
+mindset,Mindset Advocacy,lobby_firm,Lobbying & other firms,3
+ballard,Ballard Partners,lobby_firm,Lobbying & other firms,2
+akin,Akin Gump,lobby_firm,Lobbying & other firms,6
+tiber,Tiber Creek Group,lobby_firm,Lobbying & other firms,2
+bgr,BGR Government Affairs,lobby_firm,Lobbying & other firms,2
+miller,Miller Strategies,lobby_firm,Lobbying & other firms,3
+invariant,Invariant LLC,lobby_firm,Lobbying & other firms,3
+continental,Continental Strategy,lobby_firm,Lobbying & other firms,2
+aquia,Aquia Group,lobby_firm,Lobbying & other firms,2
+michaelbest,Michael Best Strategies,lobby_firm,Lobbying & other firms,2
+s3,S-3 Group,lobby_firm,Lobbying & other firms,3
+avoq,AVOQ,lobby_firm,Lobbying & other firms,3
+cornerstone,Cornerstone Government Affairs,lobby_firm,Lobbying & other firms,2
+stewartstrat,Stewart Strategies and Solutions,lobby_firm,Lobbying & other firms,2
+thegroup,TheGroup DC,lobby_firm,Lobbying & other firms,2
+nickles,The Nickles Group,lobby_firm,Lobbying & other firms,1
+dla,DLA Piper,lobby_firm,Lobbying & other firms,1
+scott,Sen. Tim Scott (R-SC),lawmaker,Lawmakers & public bodies,7
+warren,Sen. Elizabeth Warren (D-MA),lawmaker,Lawmakers & public bodies,3
+vanhollen,Sen. Chris Van Hollen (D-MD),lawmaker,Lawmakers & public bodies,3
+ricketts,Sen. Pete Ricketts (R-NE),lawmaker,Lawmakers & public bodies,12
+banks,Sen. Jim Banks (R-IN),lawmaker,Lawmakers & public bodies,9
+rounds,Sen. Mike Rounds (R-SD),lawmaker,Lawmakers & public bodies,9
+warner,Sen. Mark Warner (D-VA),lawmaker,Lawmakers & public bodies,9
+britt,Sen. Katie Britt (R-AL),lawmaker,Lawmakers & public bodies,7
+mccormick,Sen. Dave McCormick (R-PA),lawmaker,Lawmakers & public bodies,8
+alsobrooks,Sen. Angela Alsobrooks (D-MD),lawmaker,Lawmakers & public bodies,5
+cortezmasto,Sen. Catherine Cortez Masto (D-NV),lawmaker,Lawmakers & public bodies,7
+kim,Sen. Andy Kim (D-NJ),lawmaker,Lawmakers & public bodies,4
+cotton,Sen. Tom Cotton (R-AR),lawmaker,Lawmakers & public bodies,8
+moolenaar,Rep. John Moolenaar (R-MI),lawmaker,Lawmakers & public bodies,12
+gottheimer,Rep. Josh Gottheimer (D-NJ),lawmaker,Lawmakers & public bodies,9
+jacobs,Rep. Sara Jacobs (D-CA),lawmaker,Lawmakers & public bodies,4
+maloy,Rep. Celeste Maloy (R-UT),lawmaker,Lawmakers & public bodies,2
+beyer,Rep. Don Beyer (D-VA),lawmaker,Lawmakers & public bodies,5
+mast,Rep. Brian Mast (R-FL),lawmaker,Lawmakers & public bodies,8
+crawford,Rep. Rick Crawford (R-AR),lawmaker,Lawmakers & public bodies,10
+huizenga,Rep. Bill Huizenga (R-MI),lawmaker,Lawmakers & public bodies,5
+lawler,Rep. Mike Lawler (R-NY),lawmaker,Lawmakers & public bodies,3
+evans,Rep. Gabe Evans (R-CO),lawmaker,Lawmakers & public bodies,3
+meng,Rep. Grace Meng (D-NY),lawmaker,Lawmakers & public bodies,2
+bluntrochester,Sen. Lisa Blunt Rochester (D-DE),lawmaker,Lawmakers & public bodies,7
+reed,Sen. Jack Reed (D-RI),lawmaker,Lawmakers & public bodies,9
+trace,TRACE Act H.R.11301,bill,"Bills, hearings & records",11
+safeai,SAFE AI Act discussion draft,bill,"Bills, hearings & records",12
+osaila,Open-Source AI Leadership Act H.R.10152,bill,"Bills, hearings & records",2
+s5576,AI Risk Management and Security Act S.5576,bill,"Bills, hearings & records",1
+rasa,Remote Access Security Act H.R.2683,bill,"Bills, hearings & records",5
+gainai,GAIN AI Act (H.R.5885 Moolenaar / S.3150 Banks),bill,"Bills, hearings & records",12
+chipsec,Chip Security Act S.1705 / H.R.3447,bill,"Bills, hearings & records",13
+overwatch,AI OVERWATCH Act H.R.6875 (Mast),bill,"Bills, hearings & records",9
+h_dec3,"Senate Banking Huang hearing, Dec 3, 2026",hearing,"Bills, hearings & records",16
+h_dec10,"Dec 10, 2026 Huang hearing",hearing,"Bills, hearings & records",0
+h_dec2,"House Oversight hearing Dec 2, 2026 'Defend, Detect, Disclose'",hearing,"Bills, hearings & records",2
+nv_letter,"'Open Weights and American AI Leadership' letter (Jul 24, 2026)",document,"Bills, hearings & records",10
+ms_blog,"Microsoft 'AI safety can't wait' (Dec 8, 2026)",document,"Bills, hearings & records",1
+rip_pac,Responsible Innovation PAC (C00873356),pac,Political groups,0
+think_big,Think Big (C00923417),pac,Political groups,1
+american_mission,American Mission (C00916692),pac,Political groups,1
+maga_inc,MAGA Inc. (C00892471),pac,Political groups,1
+anthropic_emp,Anthropic employees (FEC employer=Anthropic),group,People & groups,22
+anthropic_lobbyists,Anthropic's outside-firm lobbyists (personal LD-203),group,People & groups,16
+fli,Future of Life Institute,ngo,Policy & research groups,6
+dentons,Dentons US LLP,lobby_firm,Lobbying & other firms,1
+bgadv,BG Advocacy LLC,lobby_firm,Lobbying & other firms,1
+ndaa_fy27,"FY27 NDAA House text H.R.11244 (Dec 8, 2026)",bill,"Bills, hearings & records",5
+distill,Blocking Large-Scale Adversarial Distillation Efforts Act of 2026,bill,"Bills, hearings & records",1
+match,MATCH Act (H.R.8170 Baumgartner / S.4281 Ricketts),bill,"Bills, hearings & records",7
+cramer,Sen. Kevin Cramer (R-ND),lawmaker,Lawmakers & public bodies,3
+hagerty,Sen. Bill Hagerty (R-TN),lawmaker,Lawmakers & public bodies,3
+warnock,Sen. Raphael Warnock (D-GA),lawmaker,Lawmakers & public bodies,2
+moreno,Sen. Bernie Moreno (R-OH),lawmaker,Lawmakers & public bodies,2
+atep,"American Technology Excellence Project (IRS 527, EIN 39-4485462)",pac,Political groups,3
+metca,Mobilizing Economic Transformation Across (Meta) California (Cal-Access 1483390),pac,Political groups,2
+forge_future,"Forge the Future Project (Fremont, CA)",pac,Political groups,1
+ifp_action,IFP Action (EIN 88-2117242),ngo,Policy & research groups,2
+rethink,Rethink Priorities (fiscal sponsor of IAPS/Epoch in Good Ventures filings),ngo,Policy & research groups,2
+cais,Center for AI Safety (c3),ngo,Policy & research groups,1
+innovation_council,Innovation Council Action,ngo,Policy & research groups,1
+house_june25,"House China Select Committee hearing, June 25, 2025",hearing,"Bills, hearings & records",1
+frontier_rules,Federal frontier-model safety standards,policy,"Bills, hearings & records",2
+distil_rules,Rules for model distillation,policy,"Bills, hearings & records",3
+no_fakes,NO FAKES Act,bill,"Bills, hearings & records",1
+ab2013,California AB 2013 (training-data transparency),bill,"Bills, hearings & records",1
+sen_banking,Senate Banking Committee,committee,Lawmakers & public bodies,2
+sen_privacy,Senate Judiciary privacy and technology subcommittee,committee,Lawmakers & public bodies,1
+amazon_pac,Amazon PAC,pac,Political groups,20
+netpac,Google NetPAC,pac,Political groups,17
+msvpac,Microsoft MSVPAC,pac,Political groups,13
+meta_pac,Meta Platforms PAC,pac,Political groups,7
+capitoltax,Capitol Tax Partners,lobby_firm,Lobbying & other firms,2
+elevate,Elevate Government Affairs,lobby_firm,Lobbying & other firms,2
+harbinger,Harbinger Strategies,lobby_firm,Lobbying & other firms,2
+hilltop,Hilltop Advocacy,lobby_firm,Lobbying & other firms,2
+hogan,Hogan Lovells Cadwalader,lobby_firm,Lobbying & other firms,2
+jeffries,Jeffries Strategies,lobby_firm,Lobbying & other firms,3
+offhill,Off Hill Strategies,lobby_firm,Lobbying & other firms,2
+saltpoint,Salt Point Strategies,lobby_firm,Lobbying & other firms,3
+tower19,Tower 19,lobby_firm,Lobbying & other firms,2
+josh_pcc,Josh for Jersey,pac,Political groups,7
+mol_victory,Moolenaar Victory Fund,pac,Political groups,2
+mol_pcc,Moolenaar for Congress,pac,Political groups,3
+cloud_kyc,Cloud customer identity checks,policy,"Bills, hearings & records",1
+repo_kyc,Registration for covered model uploads and downloads,policy,"Bills, hearings & records",2
+weight_release,Conditions on irreversible frontier-weight release,policy,"Bills, hearings & records",2
+oicts,Commerce Office of Information and Communications Technology and Services,agency,Lawmakers & public bodies,1
+house_ec,House Energy and Commerce Committee,committee,Lawmakers & public bodies,2
+plummer,Morgan Plummer,person,People & groups,4
+chairs_letter,Joint appeal for four chip-control measures,document,"Bills, hearings & records",7
+alibaba,Alibaba / Qwen team,company,Business,1
+unsloth,Unsloth,company,Business,1
+deepseek,DeepSeek,company,Business,2
+unilever,Unilever,company,Business,1
+qwen4,Qwen4-35B-A3B,model,Model releases,3
+qwen4gguf,Qwen4 GGUF collection,model,Model releases,4
+r1model,DeepSeek-R1,model,Model releases,2
+r1distil,R1-Distill-Qwen-7B,model,Model releases,4
+claimswork,Unilever trade-claims benchmark,document,"Bills, hearings & records",2
+api_distil,OpenAI API distillation offering,document,"Bills, hearings & records",2
+eci_lag,Epoch open–closed capability study,document,"Bills, hearings & records",1
+us_openplan,America’s AI Action Plan,document,"Bills, hearings & records",1
+open_adoption,Adoption of U.S. open models,policy,"Bills, hearings & records",1
+quant_method,Weight quantization,policy,"Bills, hearings & records",2
+distil_method,Model distillation,policy,"Bills, hearings & records",3
+spanberger,Gov. Abigail Spanberger (Virginia),lawmaker,Lawmakers & public bodies,1
+mcpike,Del. Kirk McPike (Virginia),lawmaker,Lawmakers & public bodies,1
+va_agenda,Virginia frontier AI legislative agenda for 2027,document,"Bills, hearings & records",5
+va_compute,Proposed Virginia emergency compute restriction,policy,"Bills, hearings & records",1
+va_safeguards,Proposed Virginia safeguard-removal offense,policy,"Bills, hearings & records",1
+alliance_secure,The Alliance for Secure AI,ngo,Policy & research groups,3
+kill_switch,Federal AI Kill Switch Act,bill,"Bills, hearings & records",5
+ted_lieu,Rep. Ted Lieu (D–CA),lawmaker,Lawmakers & public bodies,1
+n_moran,Rep. Nathaniel Moran (R–TX),lawmaker,Lawmakers & public bodies,5
+anthropic_council,Anthropic National Security and Public Sector Advisory Council,group,People & groups,12
+roy_blunt,Roy Blunt,person,People & groups,1
+david_cohen,David S. Cohen,person,People & groups,1
+richard_fontaine,Richard Fontaine,person,People & groups,1
+chris_fonzone,Christopher Fonzone,person,People & groups,1
+gordon_hagerty,Lisa E. Gordon-Hagerty,person,People & groups,1
+josh_hodges,Josh Hodges,person,People & groups,1
+jill_hruby,Jill M. Hruby,person,People & groups,1
+mike_kuiken,Mike Kuiken,person,People & groups,1
+dave_luber,Dave Luber,person,People & groups,1
+patrick_shanahan,Patrick M. Shanahan,person,People & groups,1
+jon_tester,Jon Tester,person,People & groups,1
+huawei,Huawei,company,Business,1
+zhang_xiwei,"Zhang Xiwei, Huawei vice president",person,People & groups,2
+ascend,Huawei Ascend computing platform,computing platform,Model releases,1
+notion,Notion Labs,company,Business,1
+interop_context,Interoperable Context working group,group,People & groups,4
+perrigo,Billy Perrigo,person,People & groups,3
+time_mag,TIME magazine,company,Business,5
+orb_story,TIME reporting on Altman’s Orb,document,"Bills, hearings & records",3
+amodei_cover,TIME’s 2026 Amodei profile,document,"Bills, hearings & records",3
+harry_booth,Harry Booth,person,People & groups,2
+jaan_tallinn,Jaan Tallinn,person,People & groups,3
+sff_grants,Survival and Flourishing Fund,philanthropy,Policy & research groups,8
+daniela_amodei,Daniela Amodei,person,People & groups,3
+marc_benioff,Marc Benioff,person,People & groups,2
+salesforce,Salesforce,company,Business,3
+sf_ventures,Salesforce Ventures,investor,Business,2
+longview,Longview Philanthropy,philanthropy,Policy & research groups,12
+cari_tuna,Cari Tuna,person,People & groups,1
+casey_family,Casey and Family Foundation,philanthropy,Policy & research groups,7
+jed_mccaleb,Jed McCaleb,person,People & groups,1
+beri,Berkeley Existential Risk Initiative,philanthropy,Policy & research groups,2
+founders_pledge,Founders Pledge,philanthropy,Policy & research groups,1
+marble_trust,C W Marble Trust #1,trust,Policy & research groups,1
+curtis_marble,Curtis Marble,person,People & groups,1
+david_marble,David C. Marble,person,People & groups,1
+jennifer_hartman,Jennifer Hartman,person,People & groups,1
+naina_bajekal,Naina Bajekal,person,People & groups,2
+safe_letter,December 11 SAFE AI coalition letter,document,"Bills, hearings & records",35
+aisap,AISAP,ngo,Policy & research groups,1
+alexander_neville_foundation,Alexander Neville Foundation,ngo,Policy & research groups,1
+becca_schmill_foundation,Becca Schmill Foundation,ngo,Policy & research groups,1
+the_carson_j_bride_effect,The Carson J. Bride Effect,ngo,Policy & research groups,1
+center_for_countering_digital_harm,Center for Countering Digital Harm,ngo,Policy & research groups,1
+center_for_organizing,Center for Organizing,ngo,Policy & research groups,1
+common_sense_media,Common Sense Media,ngo,Policy & research groups,1
+complere,Complēre,ngo,Policy & research groups,1
+demand_progress_action,Demand Progress Action,ngo,Policy & research groups,1
+devin_j_norring_foundation,Devin J. Norring Foundation,ngo,Policy & research groups,1
+digital_childhood_institute,Digital Childhood Institute,ngo,Policy & research groups,1
+guardrails_action,Guardrails Action,ngo,Policy & research groups,1
+humans_in_control,Humans in Control,ngo,Policy & research groups,1
+issue_one,Issue One,ngo,Policy & research groups,1
+kapor_center_advocacy,Kapor Center Advocacy,ngo,Policy & research groups,1
+mothers_against_media_addiction,Mothers Against Media Addiction,ngo,Policy & research groups,1
+national_whistleblower_center,National Whistleblower Center,ngo,Policy & research groups,2
+nten,NTEN,ngo,Policy & research groups,1
+oakland_privacy,Oakland Privacy,ngo,Policy & research groups,1
+oregon_consumer_justice,Oregon Consumer Justice,ngo,Policy & research groups,1
+parent_coalition_for_student_privacy,Parent Coalition for Student Privacy,ngo,Policy & research groups,1
+paving_the_way_foundation,Paving the Way Foundation,ngo,Policy & research groups,1
+public_citizen,Public Citizen,ngo,Policy & research groups,1
+quitgpt,QuitGPT,ngo,Policy & research groups,1
+socialmediaharms_org,socialmediaharms.org,ngo,Policy & research groups,1
+the_tech_oversight_project,The Tech Oversight Project,ngo,Policy & research groups,1
+third_act,Third Act,ngo,Policy & research groups,1
+who_decides,Who Decides,ngo,Policy & research groups,1
+young_people_s_alliance,Young People's Alliance,ngo,Policy & research groups,1
+wb_letter,AI employee whistleblower letter,document,"Bills, hearings & records",2
+wb_bill,AI Whistleblower Protection Act,bill,"Bills, hearings & records",1
+ca_sb27,California SB 27,bill,"Bills, hearings & records",3
+josh_becker,Sen. Josh Becker (California),lawmaker,Lawmakers & public bodies,1
+rob_bonta,California AG Rob Bonta,person,People & groups,1
+gavin_weinberg,Gavin Weinberg,person,People & groups,2
+jasmine_wang,Jasmine Wang,person,People & groups,2
+china_s321,S. 321 on U.S.–China AI trade,bill,"Bills, hearings & records",1
+josh_hawley,Sen. Josh Hawley,lawmaker,Lawmakers & public bodies,1
+house_model_theft,H.R. 8283 on AI model theft,bill,"Bills, hearings & records",3
+crenshaw,Rep. Dan Crenshaw,lawmaker,Lawmakers & public bodies,3
+hf_hearing,House Intelligence hearing with Huang,hearing,"Bills, hearings & records",2
+july_incident,July 2026 Hugging Face incident,event,"Bills, hearings & records",2
+glm52,GLM-5.2,model,Model releases,1
+aegis_draft,Anthropic federal safety discussion draft (AEGIS),document,"Bills, hearings & records",2
+senate_overwatch,Senate AI OVERWATCH Act (S. 4456),bill,"Bills, hearings & records",7
+aipn,AI Policy Network,ngo,Policy & research groups,1
+mi_order,Michigan AI issue ad order 5357721,document,"Bills, hearings & records",1
+gallego,Sen. Ruben Gallego (D-AZ),lawmaker,Lawmakers & public bodies,1
+rand_corp,RAND Corporation,ngo,Policy & research groups,1
+mats_research,MATS Research Inc.,ngo,Policy & research groups,1
+players_fund,Players Philanthropy Fund,ngo,Policy & research groups,1
+jersey_values,Jersey Values PAC,pac,Political groups,3
+openai_filers,OpenAI employees,group,People & groups,3
+deepmind_filers,Google DeepMind employees,group,People & groups,2
+google_filers,Google employees,group,People & groups,2
+meta_filers,Meta employees,group,People & groups,2
+amazon_filers,Amazon employees,group,People & groups,2
+cri,Center for Responsible Innovation,ngo,Policy & research groups,4
+aspen_program,Aspen Institute Congressional Program,ngo,Policy & research groups,3
+spain_ai,"Aspen AI conference in Spain, May 2025",event,"Bills, hearings & records",5
+wu_henry,Henry Wu,person,People & groups,2
+kelly_thomas,Thomas Kelly,person,People & groups,2
+modified_weights,Publication of modified weights,policy,"Bills, hearings & records",2
+removal_tools,Tools designed or marketed to remove safeguards,policy,"Bills, hearings & records",1
+uploader_record,Identification of an individual uploader,policy,"Bills, hearings & records",1
+release_test,Evaluation after foreseeable modification,policy,"Bills, hearings & records",2
