@@ -1,0 +1,51 @@
+name: Mirror the December 14 edition
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3,37 14,15 14 12 *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: edition-2026-12-14
+  cancel-in-progress: false
+jobs:
+  mirror:
+    if: github.repository == 'TriunaLabs/open-models-policy-network' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      EXPECTED: '250c4ae0addd09f28d1d8c230deba6cb09efa6bc1880f3a66bcf48d6fb8aa5e6'
+      EDITION: 'v2026.12.14'
+    steps:
+      - name: Verify the draft and mirror only a live, matching AINewsIQ release
+        shell: bash
+        run: |
+          set -euo pipefail
+          stamp=$(date -u +%Y%m%d%H%M)
+          if [[ "$stamp" < 202612141400 ]]; then
+            echo 'Preflight only. Publication is locked until 14:00 UTC.'
+            gh release view "$EDITION" --json isDraft,assets --jq 'select(.isDraft and (.assets|length == 7)) | "draft verified"' | grep -Fx 'draft verified'
+            exit 0
+          fi
+          if [[ "$stamp" > 202612142000 ]]; then echo 'Release window closed.'; exit 0; fi
+          if [[ $(gh release view "$EDITION" --json isDraft -q .isDraft) == false ]]; then
+            echo 'Already published.'
+          else
+            curl --fail --silent --show-error --retry 2 --max-time 60 https://ainewsiq.com/reports/open-models/research.zip -o edition.zip
+            echo "$EXPECTED  edition.zip" | sha256sum --check
+            gh auth setup-git
+            git clone -q --depth 1 --branch main "https://github.com/$GH_REPO.git" repo
+            cd repo
+            unzip -qo ../edition.zip
+            sha256sum --check --quiet SHA256SUMS
+            git add -- README.md ARTICLE.md POLICY.md METHODS.md CHANGELOG.md CONTRIBUTING.md SHA256SUMS data report scripts/reproduce.py
+            if ! git diff --cached --quiet; then
+              git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Archive the AINewsIQ December 14 reporting and reproducible data'
+              git push origin HEAD:main
+            fi
+            gh release edit "$EDITION" --target "$(git rev-parse HEAD)" --draft=false --latest
+          fi
+          gh api -X PUT "repos/$GH_REPO/actions/workflows/edition.yml/disable"
