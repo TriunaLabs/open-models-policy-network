@@ -1,5 +1,22 @@
 # Who gets a seat inside the lab?
 
+## Before the first public release
+
+A lab sells access to one model and plans to publish the weights of another on Friday. Which rules apply on Thursday?
+
+Sens. Jim Banks and Andy Kim say their Frontier Model Visibility Act applies only to closed models. The December 14 proposal puts reporting duties on covered developers. A lab offering both could qualify, with reports at least quarterly and 72 hours to flag specified national security events. Section 7(b) also lets Commerce designate smaller labs meeting model and comparability tests, with written notice and judicial review. [Sponsors’ announcement](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/)
+
+Section 6 permits temporary orders before an activity begins, with written findings of security risk and likely substantial harm. Section 10(1) expressly allows those orders. Section 10(3) protects open-weight development and release without that exception. The draft never defines “open-weight.” When would a planned release qualify? Other laws, including TRACE if enacted, could still apply. [Draft §§2–3, 6–7 and 10](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0) · [Senate map](https://ainewsiq.com/reports/open-models/network.html#senate)
+
+On August 21, David Sacks warned that a provider can withdraw a hosted service but cannot reliably monitor or recall every downloaded copy. Identical duties could make an open release impractical. His prediction predates both proposals. [August 21 episode, 30:12](https://www.youtube.com/watch?v=Sij_v-mcZXQ&t=1812s) · [Podcast excerpt](https://www.linkedin.com/posts/allinpod_david-sacks-predicts-the-regulatory-capture-activity-7497689348671324161-YAjG)
+
+## The cost of one accepted fix
+
+DeepSeek reports a SWE-sweep score of 13.1 for V4.1 Flash 1214, up from 4.9 in October. Its table lists GPT 6.2 Sol at 11.6 and Claude Opus 5.5 at 10.1. DeepSeek still trails overall. For a software team, the test is cost per accepted fix, including retries and review. [DeepSeek model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+
+DeepSeek describes training software improvements as progress toward recursive self-improvement. That leaves open whether the model can independently build a better successor. [December 14 release](https://api-docs.deepseek.com/news/news261214/) · [DeepSeek network](https://ainewsiq.com/reports/open-models/network.html#deepseek-update)
+
+
 ## December 14 update · A Senate proposal draws a line around open weights
 
 On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Frontier Model Visibility Act. Covered developers would report to Commerce at least quarterly and notify it within 72 hours of qualifying national security events. [Sponsors’ announcement](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/)

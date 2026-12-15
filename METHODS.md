@@ -40,3 +40,7 @@ The HTML table and CSV versions describe the same observations. Import identifie
 ## Senate update
 
 Use the bill name to find the sponsor draft dated December 9, publicly announced on December 14. The draft leaves the Senate number blank. The new records use the announcement date. Names and roles follow the two senators’ statements. Individual endorsements are attributed to speakers. The AI Policy Network also published its own endorsement. The focused view includes records 414 and 617 for comparison with SAFE AI. No line attributes legislative authorship to an outside group. The guide is editorial and the atlas is a cross-reference. Original NewsGraphics retain their original dates.
+
+## Source checks for records 692–700
+
+The Senate draft is evidence of proposed powers, not a ruling on when a model qualifies as open-weight. DeepSeek’s own table reports an evaluation under a specific coding setup. It does not establish operating cost, general superiority or independent replication. The August 21 All-In recording and excerpt establish what Sacks predicted. They do not establish coordination or his view of the later Senate text. These sources add no campaign or grant amounts.

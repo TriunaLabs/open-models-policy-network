@@ -10,19 +10,21 @@ Proposed U.S. rules could change who can share, update and run open AI models. A
 
 A developer downloads a model, makes it small enough to run on a laptop, and uploads the improved version for someone else. Under a bill introduced in Congress on December 9, that last step could require a government ID. The developer could still run the copy at home. The new obligation would arise at the repository where the next person goes to get it. [TRACE Act, introduced text, §2](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm)
 
-### Update · December 14, 2026 | A Senate proposal draws a line around open weights
+### December 14 update · The day before release
 
-On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Frontier Model Visibility Act. Covered developers would report to Commerce at least quarterly and notify it within 72 hours of qualifying national security events.
+A lab sells access to one model and plans to publish the weights of another on Friday. Which rules apply on Thursday?
 
-The distinction for a developer sharing an update is on page 11. Section 10(3) gives Commerce no authority under this bill to regulate the development, release, distribution, modification or use of open-weight models. Section 10(4) preserves other legal authority. Both proposals could pass and TRACE could still require ID from an individual uploading a covered model. [Senate draft, §10](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0) · [Map the sponsors and supporters](https://ainewsiq.com/reports/open-models/network.html#senate)
+Sens. Jim Banks and Andy Kim say their [Frontier Model Visibility Act](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/) applies only to closed models. The December 14 proposal puts reporting duties on covered developers. A lab offering both could qualify, with reports at least quarterly and 72 hours to flag specified national security events. Section 7(b) also lets Commerce designate smaller labs meeting model and comparability tests, with written notice and judicial review.
 
-Model weights are the parameters learned during training. With them, developers can run a model themselves. With a commercial API, they pay a supplier. How much is a frontier model’s lead worth once a cheaper model does the job?
+[Section 6 of the draft](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0) permits temporary orders before an activity begins, with written findings of security risk and likely substantial harm. Section 10(1) expressly allows those orders. Section 10(3) protects open-weight development and release without that exception. The draft never defines “open-weight.” When would a planned release qualify? Other laws, including TRACE if enacted, could still apply. [Senate map](https://ainewsiq.com/reports/open-models/network.html#senate)
 
-Reps. Josh Gottheimer (D–NJ) and John Moolenaar (R–MI) want a trail for investigators. They cite Hugging Face and GitHub. For covered models, TRACE would require verified contact details and other information for downloads and government ID for individual uploads. Origin, derivation and model-specific criteria determine coverage. [Sponsors’ statement](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
+With the weights, developers can run a model themselves. A hosted API charges for access.
+
+TRACE sponsors Josh Gottheimer and John Moolenaar cite Hugging Face and GitHub. Individual uploaders of covered models would provide government ID. Downloaders would supply verified contact details and other information. Coverage depends on origin, derivation and model criteria. [Sponsors’ statement](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
 
 Nvidia agreed on September 2 to pay Hugging Face stockholders about $11.9 billion. It pledged to preserve model and chip choice and said unnamed parties were lobbying for restrictions on open models. In December it still listed the deal as pending and cited rival hardware as a risk to sales. [Nvidia’s Form 8-K, Item 8.01](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm)
 
-[Explore 306 entities and 691 relationships](https://ainewsiq.com/reports/open-models/network.html#shared-firms) · [Full investigation](https://ainewsiq.com/reports/open-models/index.html)
+[314 entities and 700 records](https://ainewsiq.com/reports/open-models/network.html#shared-firms) · [Full investigation](https://ainewsiq.com/reports/open-models/index.html)
 
 TRACE sets maximum penalties of $50,000 per violation for a covered platform and $10,000 for a user who knowingly gives false registration information. It imposes no fee on local inference. An investigator could trace a download from a covered host but lose the trail when a copy changes hands again.
 
@@ -40,7 +42,7 @@ The order reaches prime contractors and subcontractors at every tier on covered 
 
 Jordan Nanos reported that an unnamed employer barred employees from downloading, testing or sharing any Chinese weights. AINewsIQ could not verify the notice or how widespread such policies are.
 
-A contractor could separate federal work or adopt one company-wide list. Its commercial team might then lose access to Qwen, which the DeepSeek order does not name.
+A contractor adopting one company-wide rule could also exclude Qwen, which the order does not name.
 
 ### What good are the weights if you can’t afford to run them?
 
@@ -52,7 +54,7 @@ Virginia’s legislative bullet ties stripping safeguards to furthering a crimin
 
 The Alliance for Secure AI endorsed Spanberger’s plans. Reps. Ted Lieu and Nathaniel Moran also named it alongside ARI and the Future of Life Institute as supporters of their federal AI Kill Switch Act. [Endorsements released by the governor](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131025-en.html)
 
-If major hosts withdrew the same model, smaller users could lose affordable access. Developers with their own hardware could still run it.
+If hosts withdrew a model, users without sufficient hardware could lose access.
 
 ### One path through the Washington network
 
@@ -66,6 +68,8 @@ ARI’s sister charity helped fund a 2025 AI conference in Spain attended by Sar
 
 ### Who gets a seat inside the lab?
 
+On August 21, [David Sacks](https://www.youtube.com/watch?v=Sij_v-mcZXQ&t=1812s) warned that a provider can withdraw a hosted service but cannot reliably monitor or recall every downloaded copy. Identical duties could make an open release impractical. His prediction predates both proposals.
+
 The [SAFE AI draft, §402(d)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf#page=51) would station federal examiners continuously at covered developers’ offices. Labs would provide workspace and access to relevant safety meetings. [Kevin Bass](https://x.com/kevinnbass/status/2131553084417404933) warned of “state commissars in AI labs” without naming a specific provision. He connects the fight over open weights and scrutiny of Nvidia CEO Jensen Huang to [David Sacks’s November warning](https://www.realclearpolitics.com/video/2026/11/09/david_sacks_democrats_want_to_create_a_surveillance_and_censorship_state_thats_turbocharged_by_ai.html) that federal release approvals could enable a “surveillance and censorship state.”
 
 [Michael Shellenberger](https://x.com/shellenberger/status/2131547584347230683) sees a similar threat in [Barack Obama’s December 9 interview](https://www.youtube.com/watch?v=yIUOejRifIQ). Obama called for AI to be “constrained and controlled and democratized” and favored revisiting Section 230 and baseline rules for recommendation algorithms. He did not propose choosing which posts go viral. TRACE §2(e) says the bill does not require advance approval of uploads. The risk of political pressure deserves scrutiny. These records do not establish a coordinated censorship plan.
@@ -75,8 +79,6 @@ The [SAFE AI draft, §402(d)](https://sarajacobs.house.gov/imo/media/doc/safe_ai
 Kevin Bass revised his [congressional map](https://github.com/kevinnbass/anthropic-network-money-congress) from 435 of 535 to 457 of 533 after updating the roster and records. That includes indirect links, even spending against members. Recipients of individual gifts across the wider network rose from 202 to 241.
 
 House Energy and Commerce members averaged 2.76 times the Anthropic employee and PAC receipts of other members over two cycles. Limiting the comparison to 2025–26 campaign receipts brings the ratio to 1.60. Donors listing Anthropic as their employer gave $15,000 to Gottheimer’s leadership PAC, $14,000 to his campaign and $28,000 to Moolenaar’s. [Check the FEC tables](https://ainewsiq.com/reports/open-models/fec.html#trace)
-
-[See the Big Eight NewsGraphic](https://ainewsiq.com/newsgraphics/who-shapes-the-rules-for-open-models) and [follow the TRACE proposal](https://ainewsiq.com/newsgraphics/trace-act-and-the-price-of-open-ai).
 
 ### Where the eight companies disagree
 
@@ -104,11 +106,15 @@ Holden Karnofsky once helped run Open Philanthropy and is married to Daniela Amo
 
 ### How long is a frontier lead worth paying for?
 
-Unilever had a concrete way to answer. It built a benchmark from its own trade claims. Microsoft CEO Satya Nadella, whose team worked on the system, said tuned open models achieved results comparable to the frontier model on that benchmark for a fraction of the cost. His account gives no dollar savings and does not identify the open models. What matters commercially is that Unilever could measure the trade-off on its own work. [Nadella’s account of Unilever’s benchmark](https://snscratchpad.com/posts/two-frontiers-of-intelligence/)
+Microsoft CEO [Satya Nadella](https://snscratchpad.com/posts/two-frontiers-of-intelligence/) says tuned open models matched frontier results on Unilever’s trade claims test at a fraction of the cost. He gave no dollar figures or model names.
+
+[DeepSeek reports](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) a SWE-sweep score of 13.1 for V4.1 Flash 1214, up from 4.9 in October. Its table lists GPT 6.2 Sol at 11.6 and Claude Opus 5.5 at 10.1. DeepSeek still trails overall. For a software team, the test is cost per accepted fix, including retries and review.
+
+DeepSeek describes training software improvements as progress toward [recursive self-improvement](https://api-docs.deepseek.com/news/news261214/). That leaves open whether the model can independently build a better successor.
 
 On December 7, Nvidia, Microsoft, OpenAI and Notion backed portable instructions, documents and skills for agents. A team testing a cheaper model could take its claims manual with it. The agreement leaves room for the provider to keep histories and learned preferences. It makes no commitment to release weights. [Interoperable Context working group letter](https://interoperable-context.org/letter)
 
-If a smaller model handles routine claims, a buyer can reserve premium calls for the exceptions. Enough such decisions can put pressure on API prices and margins while frontier labs continue advancing. Local operation also brings hardware, electricity, staff time, and the cost of checking wrong answers. A cloud provider can still earn hosting revenue when a customer switches models. A chipmaker can sell hardware either way. [AWS on hosting open-weight models](https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-bedrock-fully-managed-open-weight-models/)
+Outsourcing exceptions while handling routine work locally can squeeze API margins even as frontier models improve. Local costs include hardware, power and staff. [Cloud providers](https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-bedrock-fully-managed-open-weight-models/) can still earn hosting fees. Chipmakers can sell hardware either way.
 
 On December 6–8, 304 accounts created 462 repositories naming Qwen4-35B-A3B as their direct quantization base. Another 105 appeared December 9. On December 10–12, 183 accounts created 277. Activity was already slowing before the announcement. Listing dates cannot establish an effect from TRACE. [Hugging Face metadata](https://huggingface.co/api/models?filter=base_model%3Aquantized%3AQwen%2FQwen4-35B-A3B&sort=createdAt&direction=-1&expand=createdAt)
 
@@ -120,4 +126,4 @@ On All-In, David Friedberg warned of weaker U.S. investment and wage growth if r
 
 CoreWeave reported $10.974 billion in principal payments scheduled for 2027. Its filing includes installment loans. That schedule alone cannot establish an industrywide refinancing crisis or a motive for a particular AI bill. [CoreWeave Form 10-Q, Note 10, debt principal schedule](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
 
-Is there a war on open models? The proposals point in different directions. A rule can protect open weights in one setting while another restricts how people share them. The clearest commercial pressure comes when buyers can switch. How much useful sharing would lawmakers sacrifice for a traceable transfer? [SAFE AI discussion draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
+Is there a war on open models? The proposals point in different directions. The clearest commercial pressure comes when buyers can switch. How much useful sharing would lawmakers sacrifice for a traceable transfer? [SAFE AI discussion draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)

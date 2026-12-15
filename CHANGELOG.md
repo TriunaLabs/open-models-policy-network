@@ -1,5 +1,10 @@
 # Editions
 
+## December 14, 2026 · Release timing and model economics · v2026.12.14.2
+
+Records 692–694 cover the Senate draft, 695–698 cover DeepSeek and 699–700 cover the August 21 All-In discussion. Updated the article, guide, atlas and interactive views. The first 691 records and original NewsGraphics are unchanged. The atlas register still starts on page 41.
+
+
 ## December 14, 2026 · Senate update · v2026.12.14.1
 
 Added the 12-page reference guide, updated the investigation and rebuilt the interactive atlas. Map records 683–691 cover the Banks–Kim proposal, the proposed role of Commerce, the open-weight clause, public endorsements and organizational roles. Records 001–682 and all campaign and grant amounts are unchanged. The two original NewsGraphics remain as published.

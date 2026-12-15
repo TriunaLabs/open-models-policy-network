@@ -8,7 +8,13 @@ What changes when a volunteer takes an open AI model, makes it cheaper to run an
 
 [![Eight technology companies, shared lobbyists and selected PAC payments](report/assets/big-eight-preview.webp)](report/pdf/ainewsiq-big-eight-network.pdf)
 
-## December 14 evening update
+## Release timing and model economics · December 14
+
+[Senate orders and coverage](https://ainewsiq.com/reports/open-models/network.html#senate) · [DeepSeek results](https://ainewsiq.com/reports/open-models/network.html#deepseek-update) · [Sacks’s August warning](https://ainewsiq.com/reports/open-models/network.html#sacks-warning)
+
+What protects tomorrow’s open release today? See page 8 of the guide and page 10 of the atlas. Pages 9–10 of the guide examine DeepSeek’s reported SWE-sweep result and earlier commentary about monitoring copies.
+
+## Senate announcement
 
 [Read the 12-page reference guide](report/pdf/reference-guide.pdf) · [Explore the Senate proposal](https://ainewsiq.com/reports/open-models/network.html#senate) · [Compare the bill texts](POLICY.md)
 
@@ -26,7 +32,7 @@ On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Fro
 | What powers would examiners have? | [Commentary and bill text](POLICY.md) |
 | How quickly did Qwen4 variants spread? | [Repository observations](report/quantization-repositories.csv) · [Download counters](report/download-observations.csv) · [Publishing windows](data/publishing_windows.csv) |
 
-The [85-page PDF atlas](report/pdf/newsgraph.pdf) covers [306 entities](data/entities.csv) and [691 relationships](data/relationships.csv) across 139 types. Page 21 compares Qwen4 download counters. Page 24 begins the entity index. Match the three-digit numbers from page 41 onward to the first column of the relationship table. The register includes 635 direct links. Its evidence grades distinguish 594 primary records, 90 secondary or inferred connections and seven unverified leads.
+The [85-page PDF atlas](report/pdf/newsgraph.pdf) covers [314 entities](data/entities.csv) and [700 relationships](data/relationships.csv) across 146 types. Page 21 compares Qwen4 download counters. Page 24 begins the entity index. Match the three-digit numbers from page 41 onward to the first column of the relationship table. The register includes 644 direct links. Its evidence grades distinguish 603 primary records, 90 secondary or inferred connections and seven unverified leads.
 
 A connection can mean two firms shared a lobbyist or a committee spent money **against** a candidate. A contribution alone cannot establish why a bill was introduced or how a member voted.
 

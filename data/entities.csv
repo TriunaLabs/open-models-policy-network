@@ -8,7 +8,7 @@ nvidia,Nvidia,company,Business,16
 amazon,Amazon / AWS,company,Business,14
 xai,xAI,company,Business,1
 spacex,SpaceX,company,Business,3
-hf,Hugging Face,company,Business,10
+hf,Hugging Face,company,Business,11
 github,GitHub,company,Business,2
 a16z,Andreessen Horowitz,investor,Business,5
 sia,Semiconductor Industry Association,trade,Business,5
@@ -172,7 +172,7 @@ plummer,Morgan Plummer,person,People & groups,4
 chairs_letter,Joint appeal for four chip-control measures,document,"Bills, hearings & records",7
 alibaba,Alibaba / Qwen team,company,Business,1
 unsloth,Unsloth,company,Business,1
-deepseek,DeepSeek,company,Business,2
+deepseek,DeepSeek,company,Business,4
 unilever,Unilever,company,Business,1
 qwen4,Qwen4-35B-A3B,model,Model releases,3
 qwen4gguf,Qwen4 GGUF collection,model,Model releases,4
@@ -300,8 +300,16 @@ modified_weights,Publication of modified weights,policy,"Bills, hearings & recor
 removal_tools,Tools designed or marketed to remove safeguards,policy,"Bills, hearings & records",1
 uploader_record,Identification of an individual uploader,policy,"Bills, hearings & records",1
 release_test,Evaluation after foreseeable modification,policy,"Bills, hearings & records",2
-fmva,Frontier Model Visibility Act,bill,"Bills, hearings & records",7
-commerce,U.S. Department of Commerce,agency,Lawmakers & public bodies,1
+fmva,Frontier Model Visibility Act,bill,"Bills, hearings & records",9
+commerce,U.S. Department of Commerce,agency,Lawmakers & public bodies,2
 fmva_open,Open-weight rule of construction · §§10(3) and 10(4),document,"Bills, hearings & records",1
 sunny_gandhi,Sunny Gandhi,person,People & groups,2
 tim_fist,Timothy Fist,person,People & groups,2
+orders,Temporary orders · §6,document,"Bills, hearings & records",1
+designate,Designation of smaller developers · §7(b),document,"Bills, hearings & records",2
+flash1214,DeepSeek V4.1 Flash 1214,model,Model releases,3
+swe,SWE-sweep benchmark,document,Model releases,1
+rsi_goal,Recursive self-improvement as a research goal,policy,"Bills, hearings & records",1
+sacks,David Sacks,person,People & groups,2
+allin_aug,"All-In episode of August 21, 2026",document,"Bills, hearings & records",1
+recall,Monitoring and recall of downloaded copies,policy,"Bills, hearings & records",1
