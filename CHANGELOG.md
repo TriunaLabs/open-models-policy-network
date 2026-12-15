@@ -1,5 +1,9 @@
 # Editions
 
+## December 14, 2026 · Statements and legislative text · v2026.12.14.3
+
+Compared sponsor statements with the text on developer coverage, qualifying derivatives and Virginia’s proposed intent requirement. Updated the article, network explanations, guide and atlas. All 700 relationship records, identifiers, amounts and the two NewsGraphics are unchanged.
+
 ## December 14, 2026 · Release timing and model economics · v2026.12.14.2
 
 Records 692–694 cover the Senate draft, 695–698 cover DeepSeek and 699–700 cover the August 21 All-In discussion. Updated the article, guide, atlas and interactive views. The first 691 records and original NewsGraphics are unchanged. The atlas register still starts on page 41.

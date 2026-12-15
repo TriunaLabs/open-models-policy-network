@@ -44,3 +44,7 @@ Use the bill name to find the sponsor draft dated December 9, publicly announced
 ## Source checks for records 692–700
 
 The Senate draft is evidence of proposed powers, not a ruling on when a model qualifies as open-weight. DeepSeek’s own table reports an evaluation under a specific coding setup. It does not establish operating cost, general superiority or independent replication. The August 21 All-In recording and excerpt establish what Sacks predicted. They do not establish coordination or his view of the later Senate text. These sources add no campaign or grant amounts.
+
+## Political statements and evidence
+
+Use a politician’s statement to establish what the person said. Check its factual content against the primary record. For a bill, identify the date and stage and cite the relevant sections. Read scope, duties, enforcement and exceptions together. Where the statement omits an important condition, conflicts with the record or implies certainty the text cannot support, explain the difference and its practical effect next to the statement. Preserve uncertainty about implementation and intent.

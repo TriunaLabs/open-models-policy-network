@@ -8,6 +8,12 @@ What changes when a volunteer takes an open AI model, makes it cheaper to run an
 
 [![Eight technology companies, shared lobbyists and selected PAC payments](report/assets/big-eight-preview.webp)](report/pdf/ainewsiq-big-eight-network.pdf)
 
+## Political claims and the underlying texts
+
+[Compare the documents](POLICY.md) · [Senate provisions](report/network.html#senate) · [Guide, page 8](report/pdf/reference-guide.pdf#page=8)
+
+The Senate developer test, TRACE’s treatment of derivatives and Virginia’s two descriptions of criminal intent each change how readers should understand the public summary.
+
 ## Release timing and model economics · December 14
 
 [Senate orders and coverage](https://ainewsiq.com/reports/open-models/network.html#senate) · [DeepSeek results](https://ainewsiq.com/reports/open-models/network.html#deepseek-update) · [Sacks’s August warning](https://ainewsiq.com/reports/open-models/network.html#sacks-warning)

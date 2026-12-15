@@ -1,12 +1,24 @@
 # Who gets a seat inside the lab?
 
-## Before the first public release
+## Does the Senate bill apply only to closed models?
 
-A lab sells access to one model and plans to publish the weights of another on Friday. Which rules apply on Thursday?
+Sen. Jim Banks’s office says the Frontier Model Visibility Act “only applies to closed models.” [December 14 statement](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/)
 
-Sens. Jim Banks and Andy Kim say their Frontier Model Visibility Act applies only to closed models. The December 14 proposal puts reporting duties on covered developers. A lab offering both could qualify, with reports at least quarterly and 72 hours to flag specified national security events. Section 7(b) also lets Commerce designate smaller labs meeting model and comparability tests, with written notice and judicial review. [Sponsors’ announcement](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/)
+The draft draws a different line. Section 2(2) defines covered developers without a closed-model test. Sections 3 and 4 require reports and allow examinations. A lab that publishes weights and sells API access could qualify. Section 7(b) allows designation below the thresholds of $500 million in group revenue or $1 billion in annual model spending, subject to model and comparability tests, written notice and judicial review. [Senate Legislative Counsel draft WAL26765, December 9, §§2–4 and 7](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0)
 
-Section 6 permits temporary orders before an activity begins, with written findings of security risk and likely substantial harm. Section 10(1) expressly allows those orders. Section 10(3) protects open-weight development and release without that exception. The draft never defines “open-weight.” When would a planned release qualify? Other laws, including TRACE if enacted, could still apply. [Draft §§2–3, 6–7 and 10](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0) · [Senate map](https://ainewsiq.com/reports/open-models/network.html#senate)
+Section 10(3) limits what Commerce could regulate. It protects open-weight development and release without the §6 temporary-order exception in §10(1). That protection does not exempt the entire lab. The draft never defines “open-weight.” If a lab plans to release weights Friday, when does protection begin? Section 6 requires written findings about a qualifying risk and likely substantial harm. Section 10(4) leaves other legal authority intact. The text reviewed carries no Senate number. [Compare the provisions](report/network.html#senate)
+
+## What the TRACE announcement leaves out
+
+The TRACE sponsors highlight tools developed by foreign adversaries and name GitHub and Hugging Face. The summary leaves out a second route to coverage. Section 2(f)(5) also reaches qualifying derivatives, including updates made in the U.S. Section 2(a) requires government ID from individual uploaders. Downloaders provide name, country, affiliation, verified email and phone, plus payment details if applicable. Foundation models must also meet a size, designation or declared-use test. [Sponsors’ release](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) · [Introduced H.R. 11301, §2(a) and (f)](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm)
+
+For foundation models, origin or derivation alone is insufficient. One of the size, designation or declared-use criteria in §2(f)(5)(B) must also apply. Organizations uploading a covered model have separate documentation duties.
+
+## Which intent would Virginia require?
+
+Virginia’s agenda uses broader wording on page 1 (“to cause harm or commit crimes”) than on page 2, which ties stripping safeguards to furthering a criminal or terroristic plot. The agenda leaves the intent standard for researchers unsettled. [Governor’s agenda, pp. 1–2](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf)
+
+## Earlier commentary
 
 On August 21, David Sacks warned that a provider can withdraw a hosted service but cannot reliably monitor or recall every downloaded copy. Identical duties could make an open release impractical. His prediction predates both proposals. [August 21 episode, 30:12](https://www.youtube.com/watch?v=Sij_v-mcZXQ&t=1812s) · [Podcast excerpt](https://www.linkedin.com/posts/allinpod_david-sacks-predicts-the-regulatory-capture-activity-7497689348671324161-YAjG)
 
@@ -17,11 +29,7 @@ DeepSeek reports a SWE-sweep score of 13.1 for V4.1 Flash 1214, up from 4.9 in O
 DeepSeek describes training software improvements as progress toward recursive self-improvement. That leaves open whether the model can independently build a better successor. [December 14 release](https://api-docs.deepseek.com/news/news261214/) · [DeepSeek network](https://ainewsiq.com/reports/open-models/network.html#deepseek-update)
 
 
-## December 14 update · A Senate proposal draws a line around open weights
-
-On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Frontier Model Visibility Act. Covered developers would report to Commerce at least quarterly and notify it within 72 hours of qualifying national security events. [Sponsors’ announcement](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/)
-
-The distinction for a developer sharing an update is on page 11. Section 10(3) gives Commerce no authority under this bill to regulate the development, release, distribution, modification or use of open-weight models. Section 10(4) preserves other legal authority. Both proposals could pass and TRACE could still require ID from an individual uploading a covered model. [Draft, §§2, 3, 6 and 10](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0)
+## Endorsements and context
 
 The AI Policy Network welcomed both this proposal and the SAFE AI draft. The sponsors also quoted Sunny Gandhi of Encode AI and Timothy Fist of the Institute for Progress in support. An endorsement tells us where a speaker stands. It does not tell us who wrote the text. [AI Policy Network](https://theaipn.org/frontier-model-visibility-act/) · [Shared connections](report/network.html#senate)
 

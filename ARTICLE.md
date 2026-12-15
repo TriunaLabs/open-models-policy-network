@@ -8,25 +8,25 @@ Proposed U.S. rules could change who can share, update and run open AI models. A
 
 ### The moment a developer shares an update
 
-A developer downloads a model, makes it small enough to run on a laptop, and uploads the improved version for someone else. Under a bill introduced in Congress on December 9, that last step could require a government ID. The developer could still run the copy at home. The new obligation would arise at the repository where the next person goes to get it. [TRACE Act, introduced text, §2](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm)
+A developer downloads a model, shrinks it for a laptop and shares the update. Under the [TRACE Act introduced December 9](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm), uploading a covered model could require government ID. Running the same copy at home would not.
 
-### December 14 update · The day before release
+### Does the Senate bill apply only to closed models?
 
-A lab sells access to one model and plans to publish the weights of another on Friday. Which rules apply on Thursday?
+[Sen. Jim Banks’s office](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/) says the Frontier Model Visibility Act “only applies to closed models.”
 
-Sens. Jim Banks and Andy Kim say their [Frontier Model Visibility Act](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/) applies only to closed models. The December 14 proposal puts reporting duties on covered developers. A lab offering both could qualify, with reports at least quarterly and 72 hours to flag specified national security events. Section 7(b) also lets Commerce designate smaller labs meeting model and comparability tests, with written notice and judicial review.
+The draft draws a different line. In the [December 9 draft](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0), §2(2) defines covered developers without a closed-model test. Sections 3–4 require at least quarterly reports, notice within 72 hours for qualifying events and risk-based examinations. A lab that publishes weights and sells API access could qualify. Section 7(b) allows designation below the thresholds of $500 million in group revenue or $1 billion in annual model spending, subject to model and comparability tests, written notice and judicial review.
 
-[Section 6 of the draft](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0) permits temporary orders before an activity begins, with written findings of security risk and likely substantial harm. Section 10(1) expressly allows those orders. Section 10(3) protects open-weight development and release without that exception. The draft never defines “open-weight.” When would a planned release qualify? Other laws, including TRACE if enacted, could still apply. [Senate map](https://ainewsiq.com/reports/open-models/network.html#senate)
+Section 6 allows temporary orders before an activity begins, with written findings of national security risk and likely substantial harm. Section 10(3) protects open-weight development and release without the §6 temporary-order exception in §10(1). That protection does not exempt the entire lab. The draft never defines “open-weight.” If a lab plans to release weights Friday, when does protection begin? Section 10(4) preserves authority under other laws. [Senate map](https://ainewsiq.com/reports/open-models/network.html#senate)
 
-With the weights, developers can run a model themselves. A hosted API charges for access.
+### Who has to register under TRACE?
 
-TRACE sponsors Josh Gottheimer and John Moolenaar cite Hugging Face and GitHub. Individual uploaders of covered models would provide government ID. Downloaders would supply verified contact details and other information. Coverage depends on origin, derivation and model criteria. [Sponsors’ statement](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
+[Reps. Josh Gottheimer and John Moolenaar](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) highlight tools developed by foreign adversaries and name GitHub and Hugging Face. The summary leaves out a second route to coverage. [Section 2(f)(5)](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm) also reaches qualifying derivatives, including updates made in the U.S. Section 2(a) requires government ID from individual uploaders. Downloaders provide name, country, affiliation, verified email and phone, plus payment details if applicable. Foundation models must also meet a size, designation or declared-use test.
 
 Nvidia agreed on September 2 to pay Hugging Face stockholders about $11.9 billion. It pledged to preserve model and chip choice and said unnamed parties were lobbying for restrictions on open models. In December it still listed the deal as pending and cited rival hardware as a risk to sales. [Nvidia’s Form 8-K, Item 8.01](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm)
 
 [314 entities and 700 records](https://ainewsiq.com/reports/open-models/network.html#shared-firms) · [Full investigation](https://ainewsiq.com/reports/open-models/index.html)
 
-TRACE sets maximum penalties of $50,000 per violation for a covered platform and $10,000 for a user who knowingly gives false registration information. It imposes no fee on local inference. An investigator could trace a download from a covered host but lose the trail when a copy changes hands again.
+TRACE sets maximum penalties of $50,000 per violation for a covered platform and $10,000 for a user who knowingly gives false registration information. It imposes no fee on local inference.
 
 [12-page reference guide](https://ainewsiq.com/reports/open-models/pdf/reference-guide.pdf) · [85-page atlas](https://ainewsiq.com/reports/open-models/pdf/newsgraph.pdf)
 
@@ -50,7 +50,7 @@ A developer can own the weights and still need to rent a cluster to run them. CB
 
 On December 10, Gov. Abigail Spanberger proposed allowing Virginia’s governor to restrict compute for dangerous models during a declared emergency. Her 2027 agenda proposes a $1 million daily fine for companies that disobey. The danger threshold, duration and appeals process remain open. [December 10 written announcement](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html)
 
-Virginia’s legislative bullet ties stripping safeguards to furthering a criminal or terroristic plot. Its overview says “to cause harm or commit crimes.” Neither specifies a technique. For researchers studying refusal behavior, the questions are what intent prosecutors must prove and how a bill would protect good-faith research. [Agenda, overview and legislative proposals](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf)
+Virginia’s agenda uses broader wording on page 1 (“to cause harm or commit crimes”) than on page 2, which ties stripping safeguards to furthering a criminal or terroristic plot. The agenda leaves the intent standard for researchers unsettled. [Agenda, overview and legislative proposals](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf)
 
 The Alliance for Secure AI endorsed Spanberger’s plans. Reps. Ted Lieu and Nathaniel Moran also named it alongside ARI and the Future of Life Institute as supporters of their federal AI Kill Switch Act. [Endorsements released by the governor](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131025-en.html)
 
