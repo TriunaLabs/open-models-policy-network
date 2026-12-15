@@ -27,12 +27,12 @@ cnas,CNAS,ngo,Policy & research groups,2
 cset,CSET (Georgetown),ngo,Policy & research groups,2
 govai,GovAI,ngo,Policy & research groups,2
 metr,METR,ngo,Policy & research groups,2
-ifp,Institute for Progress,ngo,Policy & research groups,2
+ifp,Institute for Progress,ngo,Policy & research groups,3
 seedai,SeedAI,ngo,Policy & research groups,2
 lawai,LawAI,ngo,Policy & research groups,1
 tarbell,Tarbell Center for AI Journalism,ngo,Policy & research groups,9
 cais_af,Center for AI Safety Action Fund,ngo,Policy & research groups,7
-encode,Encode AI,ngo,Policy & research groups,7
+encode,Encode AI,ngo,Policy & research groups,8
 secureai,Secure AI Project,ngo,Policy & research groups,3
 coincenter,Coin Center,ngo,Policy & research groups,0
 midas,The Midas Project,ngo,Policy & research groups,0
@@ -82,14 +82,14 @@ scott,Sen. Tim Scott (R-SC),lawmaker,Lawmakers & public bodies,7
 warren,Sen. Elizabeth Warren (D-MA),lawmaker,Lawmakers & public bodies,3
 vanhollen,Sen. Chris Van Hollen (D-MD),lawmaker,Lawmakers & public bodies,3
 ricketts,Sen. Pete Ricketts (R-NE),lawmaker,Lawmakers & public bodies,12
-banks,Sen. Jim Banks (R-IN),lawmaker,Lawmakers & public bodies,9
+banks,Sen. Jim Banks (R-IN),lawmaker,Lawmakers & public bodies,10
 rounds,Sen. Mike Rounds (R-SD),lawmaker,Lawmakers & public bodies,9
 warner,Sen. Mark Warner (D-VA),lawmaker,Lawmakers & public bodies,9
 britt,Sen. Katie Britt (R-AL),lawmaker,Lawmakers & public bodies,7
 mccormick,Sen. Dave McCormick (R-PA),lawmaker,Lawmakers & public bodies,8
 alsobrooks,Sen. Angela Alsobrooks (D-MD),lawmaker,Lawmakers & public bodies,5
 cortezmasto,Sen. Catherine Cortez Masto (D-NV),lawmaker,Lawmakers & public bodies,7
-kim,Sen. Andy Kim (D-NJ),lawmaker,Lawmakers & public bodies,4
+kim,Sen. Andy Kim (D-NJ),lawmaker,Lawmakers & public bodies,5
 cotton,Sen. Tom Cotton (R-AR),lawmaker,Lawmakers & public bodies,8
 moolenaar,Rep. John Moolenaar (R-MI),lawmaker,Lawmakers & public bodies,12
 gottheimer,Rep. Josh Gottheimer (D-NJ),lawmaker,Lawmakers & public bodies,9
@@ -279,7 +279,7 @@ july_incident,July 2026 Hugging Face incident,event,"Bills, hearings & records",
 glm52,GLM-5.2,model,Model releases,1
 aegis_draft,Anthropic federal safety discussion draft (AEGIS),document,"Bills, hearings & records",2
 senate_overwatch,Senate AI OVERWATCH Act (S. 4456),bill,"Bills, hearings & records",7
-aipn,AI Policy Network,ngo,Policy & research groups,1
+aipn,AI Policy Network,ngo,Policy & research groups,2
 mi_order,Michigan AI issue ad order 5357721,document,"Bills, hearings & records",1
 gallego,Sen. Ruben Gallego (D-AZ),lawmaker,Lawmakers & public bodies,1
 rand_corp,RAND Corporation,ngo,Policy & research groups,1
@@ -300,3 +300,8 @@ modified_weights,Publication of modified weights,policy,"Bills, hearings & recor
 removal_tools,Tools designed or marketed to remove safeguards,policy,"Bills, hearings & records",1
 uploader_record,Identification of an individual uploader,policy,"Bills, hearings & records",1
 release_test,Evaluation after foreseeable modification,policy,"Bills, hearings & records",2
+fmva,Frontier Model Visibility Act,bill,"Bills, hearings & records",7
+commerce,U.S. Department of Commerce,agency,Lawmakers & public bodies,1
+fmva_open,Open-weight rule of construction · §§10(3) and 10(4),document,"Bills, hearings & records",1
+sunny_gandhi,Sunny Gandhi,person,People & groups,2
+tim_fist,Timothy Fist,person,People & groups,2

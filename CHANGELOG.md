@@ -1,5 +1,10 @@
 # Editions
 
+## December 14, 2026 · Senate update · v2026.12.14.1
+
+Added the 12-page reference guide, updated the investigation and rebuilt the interactive atlas. Map records 683–691 cover the Banks–Kim proposal, the proposed role of Commerce, the open-weight clause, public endorsements and organizational roles. Records 001–682 and all campaign and grant amounts are unchanged. The two original NewsGraphics remain as published.
+
+
 ## 2026-12-14 · First public release
 
 - Published 301 entities, 682 relationships, the full PDF register and the two NewsGraphics.

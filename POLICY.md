@@ -1,5 +1,16 @@
 # Who gets a seat inside the lab?
 
+## December 14 update · A Senate proposal draws a line around open weights
+
+On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Frontier Model Visibility Act. Covered developers would report to Commerce at least quarterly and notify it within 72 hours of qualifying national security events. [Sponsors’ announcement](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/)
+
+The distinction for a developer sharing an update is on page 11. Section 10(3) gives Commerce no authority under this bill to regulate the development, release, distribution, modification or use of open-weight models. Section 10(4) preserves other legal authority. Both proposals could pass and TRACE could still require ID from an individual uploading a covered model. [Draft, §§2, 3, 6 and 10](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0)
+
+The AI Policy Network welcomed both this proposal and the SAFE AI draft. The sponsors also quoted Sunny Gandhi of Encode AI and Timothy Fist of the Institute for Progress in support. An endorsement tells us where a speaker stands. It does not tell us who wrote the text. [AI Policy Network](https://theaipn.org/frontier-model-visibility-act/) · [Shared connections](report/network.html#senate)
+
+In July, OpenAI’s evaluation agents reached Hugging Face’s systems. Hugging Face says hosted services blocked its forensic requests, so its team ran the open-weight GLM-5.2 in-house. The same freedom to modify and operate a model that concerns regulators can help defenders investigate an incident. [OpenAI report](https://openai.com/index/hugging-face-incident-and-the-road-ahead/) · [Hugging Face account](https://huggingface.co/blog/security-incident-july-2026)
+
+
 AINewsIQ · December 14, 2026
 
 The SAFE AI discussion draft would give federal examiners a desk inside each covered developer’s offices. Section 402(d) calls for a continuous presence under an approved access plan. Developers would have to provide workspace and notify examiners of relevant meetings about the safety framework. Team members would rotate at least once every three years.

@@ -8,6 +8,12 @@ What changes when a volunteer takes an open AI model, makes it cheaper to run an
 
 [![Eight technology companies, shared lobbyists and selected PAC payments](report/assets/big-eight-preview.webp)](report/pdf/ainewsiq-big-eight-network.pdf)
 
+## December 14 evening update
+
+[Read the 12-page reference guide](report/pdf/reference-guide.pdf) · [Explore the Senate proposal](https://ainewsiq.com/reports/open-models/network.html#senate) · [Compare the bill texts](POLICY.md)
+
+On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Frontier Model Visibility Act. Covered developers would report to Commerce at least quarterly and notify it within 72 hours of qualifying national security events. The draft limits the authority it would confer over open weights. It does not override other laws. [Section 10, page 11](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0)
+
 ## Where to start
 
 | Question | Evidence |
@@ -20,7 +26,7 @@ What changes when a volunteer takes an open AI model, makes it cheaper to run an
 | What powers would examiners have? | [Commentary and bill text](POLICY.md) |
 | How quickly did Qwen4 variants spread? | [Repository observations](report/quantization-repositories.csv) · [Download counters](report/download-observations.csv) · [Publishing windows](data/publishing_windows.csv) |
 
-The [85-page PDF atlas](report/pdf/newsgraph.pdf) covers [301 entities](data/entities.csv) and [682 relationships](data/relationships.csv) across 137 types. Page 21 compares Qwen4 download counters. Page 24 begins the entity index. Match the three-digit numbers from page 41 onward to the first column of the relationship table. The register includes 626 direct links. Its evidence grades distinguish 585 primary records, 90 secondary or inferred connections and seven unverified leads.
+The [85-page PDF atlas](report/pdf/newsgraph.pdf) covers [306 entities](data/entities.csv) and [691 relationships](data/relationships.csv) across 139 types. Page 21 compares Qwen4 download counters. Page 24 begins the entity index. Match the three-digit numbers from page 41 onward to the first column of the relationship table. The register includes 635 direct links. Its evidence grades distinguish 594 primary records, 90 secondary or inferred connections and seven unverified leads.
 
 A connection can mean two firms shared a lobbyist or a committee spent money **against** a candidate. A contribution alone cannot establish why a bill was introduced or how a member voted.
 

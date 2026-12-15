@@ -10,17 +10,23 @@ Proposed U.S. rules could change who can share, update and run open AI models. A
 
 A developer downloads a model, makes it small enough to run on a laptop, and uploads the improved version for someone else. Under a bill introduced in Congress on December 9, that last step could require a government ID. The developer could still run the copy at home. The new obligation would arise at the repository where the next person goes to get it. [TRACE Act, introduced text, §2](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm)
 
-Model weights are the numerical parameters learned during training. Someone who has them can run the model on hardware they control. Someone using a commercial API pays a supplier to run it. The policy question is who gets to set conditions on the handoff between one developer and the next. There is a business question tucked inside it. How much is a frontier model’s lead worth once a cheaper model does a customer’s job well enough?
+### Update · December 14, 2026 | A Senate proposal draws a line around open weights
 
-Rep. Josh Gottheimer (D–NJ) introduced the TRACE Act with Rep. John Moolenaar (R–MI). They argue investigators need a trail when criminals use foreign-adversary AI tools, and name Hugging Face and GitHub as examples of repositories. The bill would require verified contact details for covered downloads and stronger identification for uploads. Whether a model qualifies depends on its origin or derivation and the applicable statutory criteria. Commerce would set a size threshold for foundation models and could designate individual models. [Sponsors’ statement](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
+On December 14, Sens. Jim Banks (R–IN) and Andy Kim (D–NJ) announced the Frontier Model Visibility Act. Covered developers would report to Commerce at least quarterly and notify it within 72 hours of qualifying national security events.
+
+The distinction for a developer sharing an update is on page 11. Section 10(3) gives Commerce no authority under this bill to regulate the development, release, distribution, modification or use of open-weight models. Section 10(4) preserves other legal authority. Both proposals could pass and TRACE could still require ID from an individual uploading a covered model. [Senate draft, §10](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&dl=0) · [Map the sponsors and supporters](https://ainewsiq.com/reports/open-models/network.html#senate)
+
+Model weights are the parameters learned during training. With them, developers can run a model themselves. With a commercial API, they pay a supplier. How much is a frontier model’s lead worth once a cheaper model does the job?
+
+Reps. Josh Gottheimer (D–NJ) and John Moolenaar (R–MI) want a trail for investigators. They cite Hugging Face and GitHub. For covered models, TRACE would require verified contact details and other information for downloads and government ID for individual uploads. Origin, derivation and model-specific criteria determine coverage. [Sponsors’ statement](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
 
 Nvidia agreed on September 2 to pay Hugging Face stockholders about $11.9 billion. It pledged to preserve model and chip choice and said unnamed parties were lobbying for restrictions on open models. In December it still listed the deal as pending and cited rival hardware as a risk to sales. [Nvidia’s Form 8-K, Item 8.01](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm)
 
-[Explore the network](https://ainewsiq.com/reports/open-models/network.html#shared-firms) of 301 entities and 682 relationships or read the [full investigation](https://ainewsiq.com/reports/open-models/index.html). [GitHub data and methods](https://github.com/TriunaLabs/open-models-policy-network).
+[Explore 306 entities and 691 relationships](https://ainewsiq.com/reports/open-models/network.html#shared-firms) · [Full investigation](https://ainewsiq.com/reports/open-models/index.html)
 
 TRACE sets maximum penalties of $50,000 per violation for a covered platform and $10,000 for a user who knowingly gives false registration information. It imposes no fee on local inference. An investigator could trace a download from a covered host but lose the trail when a copy changes hands again.
 
-[Download the 85-page PDF atlas](https://ainewsiq.com/reports/open-models/pdf/newsgraph.pdf). Page 21 compares the Qwen4 counters. The register starting on page 41 lists every relationship.
+[12-page reference guide](https://ainewsiq.com/reports/open-models/pdf/reference-guide.pdf) · [85-page atlas](https://ainewsiq.com/reports/open-models/pdf/newsgraph.pdf)
 
 ### Who takes the risk when a modified model goes public?
 
@@ -34,7 +40,7 @@ The order reaches prime contractors and subcontractors at every tier on covered 
 
 Jordan Nanos reported that an unnamed employer barred employees from downloading, testing or sharing any Chinese weights. AINewsIQ could not verify the notice or how widespread such policies are.
 
-Consider two teams using the same document assistant. A contractor could track every model update and separate federal work from commercial projects. Or it could approve one list for everyone. A commercial team could then lose access to Qwen even though the DeepSeek order does not name it.
+A contractor could separate federal work or adopt one company-wide list. Its commercial team might then lose access to Qwen, which the DeepSeek order does not name.
 
 ### What good are the weights if you can’t afford to run them?
 
@@ -42,7 +48,7 @@ A developer can own the weights and still need to rent a cluster to run them. CB
 
 On December 10, Gov. Abigail Spanberger proposed allowing Virginia’s governor to restrict compute for dangerous models during a declared emergency. Her 2027 agenda proposes a $1 million daily fine for companies that disobey. The danger threshold, duration and appeals process remain open. [December 10 written announcement](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html)
 
-The criminal proposal has a different trigger. The legislative bullet on page two ties stripping safeguards from an open-weight model to furthering a criminal or terroristic plot. The overview on page one uses the broader phrase “to cause harm or commit crimes.” The difference matters to a lab modifying refusal behavior, sometimes called abliteration, so a model will answer legitimate research questions. The outline specifies no particular modification technique. Bill text would need to say what intent prosecutors must prove and whether good-faith model evaluation is expressly protected. [Agenda, overview and legislative proposals](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf)
+Virginia’s legislative bullet ties stripping safeguards to furthering a criminal or terroristic plot. Its overview says “to cause harm or commit crimes.” Neither specifies a technique. For researchers studying refusal behavior, the questions are what intent prosecutors must prove and how a bill would protect good-faith research. [Agenda, overview and legislative proposals](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf)
 
 The Alliance for Secure AI endorsed Spanberger’s plans. Reps. Ted Lieu and Nathaniel Moran also named it alongside ARI and the Future of Life Institute as supporters of their federal AI Kill Switch Act. [Endorsements released by the governor](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131025-en.html)
 
@@ -114,4 +120,4 @@ On All-In, David Friedberg warned of weaker U.S. investment and wage growth if r
 
 CoreWeave reported $10.974 billion in principal payments scheduled for 2027. Its filing includes installment loans. That schedule alone cannot establish an industrywide refinancing crisis or a motive for a particular AI bill. [CoreWeave Form 10-Q, Note 10, debt principal schedule](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm)
 
-So is there a war on open models? Federal and Virginia officials have proposed rules that could make some weights harder to obtain, update, release, or run on rented hardware. The evidence also shows companies defending the ability to publish them. The economic risk is clearest for paid services when a buyer can switch. Whose concerns will lawmakers carry into the final rules, and how much useful sharing would those rules cost? [SAFE AI discussion draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
+Is there a war on open models? The proposals point in different directions. A rule can protect open weights in one setting while another restricts how people share them. The clearest commercial pressure comes when buyers can switch. How much useful sharing would lawmakers sacrifice for a traceable transfer? [SAFE AI discussion draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)

@@ -36,3 +36,7 @@ Repository creation dates are UTC. Listings declare a direct quantization base. 
 Run `python scripts/reproduce.py` to recalculate the public exports from the embedded network, campaign tables and repository observations. To write fresh exports in a working copy use `python scripts/reproduce.py --write`. Verify against a clean release before editing. This reproduces the publication tables from their frozen inputs. It does not re-fetch the complete FEC database, resolve names anew or independently verify source claims.
 
 The HTML table and CSV versions describe the same observations. Import identifiers as text. The article, evidence sheets and graphics are dated editorial work. For corrections, include the edition and primary record.
+
+## Senate update
+
+Use the bill name to find the sponsor draft dated December 9, publicly announced on December 14. The draft leaves the Senate number blank. The new records use the announcement date. Names and roles follow the two senators’ statements. Individual endorsements are attributed to speakers. The AI Policy Network also published its own endorsement. The focused view includes records 414 and 617 for comparison with SAFE AI. No line attributes legislative authorship to an outside group. The guide is editorial and the atlas is a cross-reference. Original NewsGraphics retain their original dates.
