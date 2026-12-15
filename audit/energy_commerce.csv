@@ -1,0 +1,33 @@
+﻿company,field,scope,committee_usd,other_House_usd,committee_mean,other_House_mean,ratio
+Anthropic,employer,individuals,233147.00,1073650.00,4317.54,2863.07,1.50801
+Anthropic,either,individuals,233147.00,1105150.00,4317.54,2947.07,1.46503
+Anthropic,employer,individuals + PAC,265397.00,1148900.00,4914.76,3063.73,1.60417
+Anthropic,either,individuals + PAC,265397.00,1180400.00,4914.76,3147.73,1.56136
+OpenAI,employer,individuals,9250.00,126319.00,171.3,336.85,0.50852
+OpenAI,either,individuals,9250.00,126319.00,171.3,336.85,0.50852
+OpenAI,employer,individuals + PAC,9250.00,126319.00,171.3,336.85,0.50852
+OpenAI,either,individuals + PAC,9250.00,126319.00,171.3,336.85,0.50852
+Google,employer,individuals,152575.00,760278.00,2825.46,2027.41,1.39363
+Google,either,individuals,152605.00,763278.00,2826.02,2035.41,1.38843
+Google,employer,individuals + PAC,334075.00,1390662.32,6186.57,3708.43,1.66824
+Google,either,individuals + PAC,334105.00,1393662.32,6187.13,3716.43,1.6648
+Microsoft,employer,individuals,66144.00,400454.00,1224.89,1067.88,1.14703
+Microsoft,either,individuals,66144.00,400454.00,1224.89,1067.88,1.14703
+Microsoft,employer,individuals + PAC,152644.00,765954.00,2826.74,2042.54,1.38393
+Microsoft,either,individuals + PAC,152644.00,765954.00,2826.74,2042.54,1.38393
+Amazon,employer,individuals,57595.00,235965.00,1066.57,629.24,1.69502
+Amazon,either,individuals,57845.00,237465.00,1071.2,633.24,1.69162
+Amazon,employer,individuals + PAC,197595.00,868965.00,3659.17,2317.24,1.57911
+Amazon,either,individuals + PAC,197845.00,870465.00,3663.8,2321.24,1.57838
+Meta,employer,individuals,32864.00,156196.00,608.59,416.52,1.46113
+Meta,either,individuals,32864.00,159196.00,608.59,424.52,1.43359
+Meta,employer,individuals + PAC,96364.00,267696.00,1784.52,713.86,2.49983
+Meta,either,individuals + PAC,96364.00,270696.00,1784.52,721.86,2.47213
+Nvidia,employer,individuals,21840.00,86668.00,404.44,231.11,1.74997
+Nvidia,either,individuals,21840.00,86668.00,404.44,231.11,1.74997
+Nvidia,employer,individuals + PAC,21840.00,86668.00,404.44,231.11,1.74997
+Nvidia,either,individuals + PAC,21840.00,86668.00,404.44,231.11,1.74997
+xAI,employer,individuals,0.00,0.00,0.0,0.0,
+xAI,either,individuals,0.00,0.00,0.0,0.0,
+xAI,employer,individuals + PAC,0.00,0.00,0.0,0.0,
+xAI,either,individuals + PAC,0.00,0.00,0.0,0.0,

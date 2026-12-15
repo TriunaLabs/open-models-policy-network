@@ -1,5 +1,13 @@
 # Editions
 
+## December 15, 2026 · Campaign finance update
+
+The employer-only comparison remains reproducible. We added occupation to the search and recovered 36 more campaign entries totaling $41,934. All $31,500 of the new Anthropic matches went to House campaigns outside Energy and Commerce, reducing its committee-to-other-House ratio from 1.60 to 1.56.
+
+[Read the follow-up](https://ainewsiq.com/article/8bb5f112-83d2-46b9-8de4-332d6655b557) · [Explore receipts](https://ainewsiq.com/reports/open-models/campaign-audit.html) · [Methods](audit/METHODS.md) · [36 new records](audit/added_receipts.csv)
+
+Release v2026.12.15 adds the campaign audit and revises the scope of map record 326 for Brian Mast. The original $43,000 employer match and the $57,000 two-field match both include the joint fundraiser. Earlier releases, all 700 record IDs and both NewsGraphics are preserved.
+
 ## What changed since first publication?
 
 December 14, 2026 · Pacific time

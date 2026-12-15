@@ -48,3 +48,7 @@ The Senate draft is evidence of proposed powers, not a ruling on when a model qu
 ## Political statements and evidence
 
 Use a politician’s statement to establish what the person said. Check its factual content against the primary record. For a bill, identify the date and stage and cite the relevant sections. Read scope, duties, enforcement and exceptions together. Where the statement omits an important condition, conflicts with the record or implies certainty the text cannot support, explain the difference and its practical effect next to the statement. Preserve uncertainty about implementation and intent.
+
+## December 15, 2026 · Campaign finance supplement
+
+The historical campaign_records.csv, campaign_totals.csv and fec.html retain the original employer-only series for reproduction. Use [the updated table](audit/company_totals.csv) and [two-field methodology](audit/METHODS.md) for current figures. The campaign table excludes joint fundraising and leadership receipts. Network record 326 has broader scope. It combines $40,000 in individual campaign receipts with $17,000 received by the joint fundraiser and does not count its later allocations again. Its prior amount of $43,000 used employer alone. Other network records remain dated examples with their own scope. Do not add the network to the new tables.

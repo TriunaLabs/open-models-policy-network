@@ -6,6 +6,12 @@ Paul Woll · AINewsIQ · December 14, 2026 · Editorial
 
 Proposed U.S. rules could change who can share, update and run open AI models. An interactive map traces eight tech companies, their lobbyists and the money reaching Congress.
 
+## December 15, 2026 · Campaign finance update
+
+The employer-only comparison remains reproducible. We added occupation to the search and recovered 36 more campaign entries totaling $41,934. All $31,500 of the new Anthropic matches went to House campaigns outside Energy and Commerce, reducing its committee-to-other-House ratio from 1.60 to 1.56.
+
+[Read the follow-up](https://ainewsiq.com/article/8bb5f112-83d2-46b9-8de4-332d6655b557) · [Explore receipts](https://ainewsiq.com/reports/open-models/campaign-audit.html) · [Methods](audit/METHODS.md) · [36 new records](audit/added_receipts.csv)
+
 ## What changed since first publication?
 
 December 14, 2026 · Pacific time
@@ -91,7 +97,7 @@ The [SAFE AI draft, §402(d)](https://sarajacobs.house.gov/imo/media/doc/safe_ai
 
 Kevin Bass revised his [congressional map](https://github.com/kevinnbass/anthropic-network-money-congress) from 435 of 535 to 457 of 533 after updating the roster and records. That includes indirect links, even spending against members. Recipients of individual gifts across the wider network rose from 202 to 241.
 
-House Energy and Commerce members averaged 2.76 times the Anthropic employee and PAC receipts of other members over two cycles. Limiting the comparison to 2025–26 campaign receipts brings the ratio to 1.60. Donors listing Anthropic as their employer gave $15,000 to Gottheimer’s leadership PAC, $14,000 to his campaign and $28,000 to Moolenaar’s. [Check the FEC tables](https://ainewsiq.com/reports/open-models/fec.html#trace)
+December 15 update · Our [two-field FEC audit](https://ainewsiq.com/article/8bb5f112-83d2-46b9-8de4-332d6655b557) lowered the 2025–26 Energy and Commerce ratio from 1.60 to 1.56. All $31,500 in added Anthropic matches went to campaigns outside the committee. The separate two-cycle estimate remains 2.76. Gottheimer’s campaign received $14,000 and Moolenaar’s $28,000 in individual matches. Jersey Values PAC received $15,000 separately.
 
 ### Where the eight companies disagree
 

@@ -1,0 +1,4 @@
+﻿company,member_id,member,seat,committee_id,committee,designation,date,usd,field,employer_alias,occupation_alias,type,file,transaction,sub,image,FEC_file,job_in_employer_field,electronic_file_match,OpenFEC_match
+Amazon,,,,C00439521,AMERICAN SECURITY PAC,D,2025-06-16,1000.00,occupation,,AMAZON,15,1906049,SA11AI.8094,4072920251212312602,202507249764219312,https://docquery.fec.gov/dcdev/posted/1906049.fec,VP,Yes,Yes
+Amazon,,,,C00439521,AMERICAN SECURITY PAC,D,2026-07-06,1000.00,occupation,,AMAZON,15,2019533,SA11AI.8598,4101520261612514247,202610119908616036,https://docquery.fec.gov/dcdev/posted/2019533.fec,VP,Yes,Yes
+Microsoft,,,,C00933986,FISH FAMILY FREEDOM FUND,J,2026-09-29,250.00,occupation,,MICROSOFT CORPORATION,15,2026722,11040197,4102320261615106223,202610159914864276,https://docquery.fec.gov/dcdev/posted/2026722.fec,Software Engineer,Yes,Yes

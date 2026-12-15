@@ -1,0 +1,17 @@
+﻿company,category,employer_only,both,occupation_only,signed_usd,added_rows
+Anthropic,joint,3916634.00,0.00,0.00,3916634.00,0
+Anthropic,leadership,670000.00,0.00,0.00,670000.00,0
+OpenAI,joint,113991.00,0.00,0.00,113991.00,0
+OpenAI,leadership,14500.00,0.00,0.00,14500.00,0
+Google,joint,604677.00,0.00,0.00,604677.00,0
+Google,leadership,68120.00,0.00,0.00,68120.00,0
+Microsoft,joint,644142.00,0.00,250.00,644392.00,1
+Microsoft,leadership,81265.00,0.00,0.00,81265.00,0
+Amazon,joint,291873.00,5.00,0.00,291878.00,0
+Amazon,leadership,9252.00,0.00,2000.00,11252.00,2
+Meta,joint,184522.00,0.00,0.00,184522.00,0
+Meta,leadership,29525.00,0.00,0.00,29525.00,0
+Nvidia,joint,187089.00,0.00,0.00,187089.00,0
+Nvidia,leadership,1270.00,0.00,0.00,1270.00,0
+xAI,joint,0.00,0.00,0.00,0.00,0
+xAI,leadership,0.00,0.00,0.00,0.00,0
