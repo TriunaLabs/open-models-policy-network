@@ -6,6 +6,19 @@ Paul Woll · AINewsIQ · December 14, 2026 · Editorial
 
 Proposed U.S. rules could change who can share, update and run open AI models. An interactive map traces eight tech companies, their lobbyists and the money reaching Congress.
 
+## What changed since first publication?
+
+December 14, 2026 · Pacific time
+
+| Time | Edition | Changes |
+| --- | --- | --- |
+| 6:00 a.m. | First edition | The investigation opened with TRACE, the costs of sharing models and the Washington network. It included 301 entities, 682 relationships, the atlas and both NewsGraphics. |
+| 10:41 p.m. | Senate proposal | Added the Frontier Model Visibility Act, a 12-page reference guide and records 683–691. The network grew to 306 entities. |
+| 10:58 p.m. | Release timing and competition | Added the question of when a planned release qualifies, David Sacks’s August remarks and DeepSeek’s results. Records 692–700 brought the total to 314 entities. |
+| 11:13 p.m. | Political claims checked | Compared the Senate sponsors’ description with the developer test, traced U.S. derivatives under TRACE and distinguished two descriptions of criminal intent in Virginia’s agenda. |
+
+[Compare changed passages](https://ainewsiq.com/reports/open-models/updates.html) · [First published article](https://github.com/TriunaLabs/open-models-policy-network/blob/v2026.12.14/ARTICLE.md) · [Original files](https://github.com/TriunaLabs/open-models-policy-network/releases/tag/v2026.12.14)
+
 ### The moment a developer shares an update
 
 A developer downloads a model, shrinks it for a laptop and shares the update. Under the [TRACE Act introduced December 9](https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm), uploading a covered model could require government ID. Running the same copy at home would not.

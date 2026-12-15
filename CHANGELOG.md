@@ -1,5 +1,22 @@
 # Editions
 
+## What changed since first publication?
+
+December 14, 2026 · Pacific time
+
+| Time | Edition | Changes |
+| --- | --- | --- |
+| 6:00 a.m. | First edition | The investigation opened with TRACE, the costs of sharing models and the Washington network. It included 301 entities, 682 relationships, the atlas and both NewsGraphics. |
+| 10:41 p.m. | Senate proposal | Added the Frontier Model Visibility Act, a 12-page reference guide and records 683–691. The network grew to 306 entities. |
+| 10:58 p.m. | Release timing and competition | Added the question of when a planned release qualifies, David Sacks’s August remarks and DeepSeek’s results. Records 692–700 brought the total to 314 entities. |
+| 11:13 p.m. | Political claims checked | Compared the Senate sponsors’ description with the developer test, traced U.S. derivatives under TRACE and distinguished two descriptions of criminal intent in Virginia’s agenda. |
+
+[Compare changed passages](https://ainewsiq.com/reports/open-models/updates.html) · [First published article](https://github.com/TriunaLabs/open-models-policy-network/blob/v2026.12.14/ARTICLE.md) · [Original files](https://github.com/TriunaLabs/open-models-policy-network/releases/tag/v2026.12.14)
+
+## Reading aids · v2026.12.14.4
+
+Added a comparison of the first and latest December 14 article text, links to the revised passages and edition markers in the PDFs. The comparison omits unchanged paragraphs. This release changes navigation only. The article remains at version 4, with three reporting updates after first publication. Both NewsGraphics and all 700 relationship records are unchanged.
+
 ## December 14, 2026 · Statements and legislative text · v2026.12.14.3
 
 Compared sponsor statements with the text on developer coverage, qualifying derivatives and Virginia’s proposed intent requirement. Updated the article, network explanations, guide and atlas. All 700 relationship records, identifiers, amounts and the two NewsGraphics are unchanged.
